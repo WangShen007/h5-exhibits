@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN" data-read="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#284641">
+  <title>一片，一朵。｜绞胎切泥台</title>
+  <link rel="stylesheet" href="工坊/切泥台.css">
+  <script>if(new URLSearchParams(location.search).get('lang')==='en'){document.documentElement.dataset.read='en';document.documentElement.lang='en'}</script>
+</head>
+<body data-state="loading">
+  <div class="desk">
+    <header class="mast">
+      <div class="origin">
+        <svg viewBox="0 0 44 39" aria-hidden="true"><g transform="rotate(-8 22 20)" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="16" cy="18" rx="8.3" ry="15.4" transform="rotate(39 16 18)"/><ellipse cx="27" cy="22" rx="8.3" ry="15.4" transform="rotate(39 27 22)"/></g></svg>
+        <span data-l="zh">唐 · 河南巩义窑</span><span data-l="en">Tang · Gongyi, Henan</span>
+      </div>
+      <nav><button type="button" id="notes"><span data-l="zh">作品手记</span><span data-l="en">Field notes</span><span class="plus" aria-hidden="true">+</span></button>
+        <button type="button" id="language"><span data-l="zh" lang="en">English</span><span data-l="en" lang="zh-CN">中文</span></button></nav>
+    </header>
+    <main class="bench">
+      <div class="legend">
+        <div class="plate"><i id="plateNumber" aria-hidden="true">I.</i><span class="hair"></span><span id="plateName"></span></div>
+        <h1><span data-l="zh"><b>一片<em>，</em></b><b>一朵<em>。</em></b></span><span data-l="en"><b>Flowers</b><b>by the slice<i>.</i></b></span></h1>
+        <p class="translation"><span data-l="zh" lang="en">Flowers by the slice.</span><span data-l="en" lang="zh-CN">一片，一朵。</span></p>
+        <div class="ledger">
+          <div class="clays" id="clays"><span class="sample white"></span><span data-l="zh">白泥</span><span data-l="en">White clay</span><span class="join" aria-hidden="true">/</span><span class="sample umber"></span><span data-l="zh">褐泥</span><span data-l="en">Brown clay</span></div>
+          <div class="impression" id="impression" hidden><svg id="register" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><path id="outline"/><path id="knifeprint"/></svg>
+            <span><span data-l="zh">这一刀</span><span data-l="en">Your cut</span><small id="angle"></small></span>
+          </div>
+        </div>
+      </div>
+      <div class="work" id="work" tabindex="0" role="group" aria-describedby="keyhelp">
+        <canvas id="shadow" aria-hidden="true"></canvas><canvas id="clay" aria-hidden="true"></canvas>
+        <svg id="tools" aria-hidden="true">
+          <g id="thread" opacity="0">
+            <path id="underside"/><path id="wire"/>
+            <g id="heel"><path d="M-17 0H-3" class="grip"/><path d="M-5 0H-1" class="collar"/></g>
+            <g id="nose"><path d="M2 0H14" class="grip"/><path d="M0 0H4" class="collar"/></g>
+          </g>
+          <g id="reticle" display="none"><circle r="6"/><path d="M-11 0h4m14 0h4M0-11v4m0 14v4"/></g>
+        </svg>
+      </div>
+      <div class="console">
+        <div class="phrase"><svg aria-hidden="true" viewBox="0 0 36 27"><path d="m5 21 25-16" stroke="currentColor" stroke-width="1.45"/><circle cx="5" cy="21" r="2.2"/><circle cx="30" cy="5" r="2.2"/></svg><div><p id="message" role="status" aria-live="polite"></p>
+          <p class="credit"><span data-l="zh">未施釉数字泥 · 纹样据故宫博物院藏《巩义窑绞胎枕》</span><span data-l="en">Unglazed digital clay · Motif after the Palace Museum’s Gongyi pillow.</span></p></div></div>
+        <div id="actions" hidden>
+          <button type="button" id="join"></button>
+          <button type="button" id="again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10a7.3 7.3 0 1 1 .4 5M5 5v5h5"/></svg><span data-l="zh">再切一刀</span><span data-l="en">Cut again</span></button>
+        </div>
+      </div>
+    </main>
+    <footer class="colophon"><div class="edition"><img id="contestMark" src="工坊/赛事标志.svg" width="90" height="22" alt="第八届中原广告艺术大赛"><span data-l="zh">古韵承中原，文明传四海</span><span data-l="en">From China’s Central Plains to the world</span></div>
+    </footer>
+  </div>
+  <p class="sr" id="keyhelp"></p>
+  <dialog id="book" aria-labelledby="noteTitle">
+    <header><span data-l="zh">作品手记</span><span data-l="en">Field notes</span><form method="dialog"><button id="closeNote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form></header>
+    <article>
+      <h2 id="noteTitle"><span data-l="zh">泥条里的一朵花。</span><span data-l="en">A flower in the cut.</span></h2>
+      <p data-l="zh">唐代巩义窑绞胎枕上，白、褐两色胎土在黄釉下显出团花。细看枕面中央偏左的一朵：浅圈围住五瓣，每瓣里的细纹折回几层，中间留着一小块不甚规整的浅色花心。</p>
+      <p data-l="en">On a Tang pillow from Gongyi, white and brown clays form flowers beneath a yellow glaze. Look just left of centre on the pillow top: a pale rim encloses five petals, each with fine folded bands, around a small, uneven heart.</p>
+      <h3><span data-l="zh">在这张案上</span><span data-l="en">At this table</span></h3>
+      <p data-l="zh">从泥条外缘起手，穿到另一边。横着、斜着、顺着都行。入点和出点牵起一根直线，沿视线切到底；停在泥里，只收线。切开可点「对合」看两面归位，再换个地方下刀。</p>
+      <p data-l="en">Start at the rim and drag through to the far edge. Cut across, along or at a slant. Where you enter and leave sets a straight plane extending into the screen. Stop inside and the wire lifts away. Rejoin the faces, or cut the cane afresh.</p>
+      <p class="reference"><span data-l="zh">纹样据<a href="https://www.dpm.org.cn/collection/ceramic/227103.html" target="_blank" rel="noopener noreferrer">故宫博物院藏《巩义窑绞胎枕》</a>（新00151748）。案上以未施釉的数字泥条演绎这朵花；泥层怎样沿条身转折，是本作的造型选择。</span><span data-l="en">Motif source: <a href="https://www.dpm.org.cn/collection/ceramic/227103.html" target="_blank" rel="noopener noreferrer">Gongyi marbled pillow, Palace Museum</a> (Xin 00151748). This table interprets the flower in unglazed digital clay. The way its layers turn along the cane is a choice made for this work.</span></p>
+    </article>
+  </dialog>
+  <script src="工坊/泥料.js"></script><script src="工坊/团花泥层.js"></script><script src="工坊/泥胚.js"></script><script src="工坊/光与泥.js"></script><script src="工坊/下刀.js"></script>
+</body></html>
